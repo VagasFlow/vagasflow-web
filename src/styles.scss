@@ -1,1 +1,65 @@
 @import "tailwindcss";
+
+@theme {
+  --color-surface: #f8fafb;
+  --color-surface-bright: #f8fafb;
+  --color-surface-dim: #d4dbde;
+  --color-surface-container-lowest: #ffffff;
+  --color-surface-container-low: #f0f4f6;
+  --color-surface-container: #eaeff0;
+  --color-surface-container-high: #e3e9eb;
+  --color-surface-container-highest: #dce4e6;
+  --color-surface-variant: #dce4e6;
+  --color-surface-tint: #006c5a;
+  --color-background: #f8fafb;
+
+  --color-primary: #006c5a;
+  --color-primary-dim: #005e4f;
+  --color-primary-fixed: #7cf8da;
+  --color-primary-fixed-dim: #6de9cc;
+  --color-primary-container: #7cf8da;
+  --color-on-primary: #e4fff5;
+  --color-on-primary-container: #005d4d;
+  --color-on-primary-fixed: #00483c;
+
+  --color-secondary: #49636f;
+  --color-secondary-dim: #3d5762;
+  --color-secondary-container: #cbe7f5;
+  --color-secondary-fixed: #cbe7f5;
+  --color-secondary-fixed-dim: #bdd9e6;
+  --color-on-secondary: #f2faff;
+  --color-on-secondary-container: #3c5561;
+
+  --color-tertiary: #7f5700;
+  --color-tertiary-dim: #704c00;
+  --color-tertiary-container: #feb300;
+  --color-tertiary-fixed: #feb300;
+  --color-tertiary-fixed-dim: #eda600;
+  --color-on-tertiary: #fff8f2;
+  --color-on-tertiary-container: #523700;
+
+  --color-error: #a83836;
+  --color-error-dim: #67040d;
+  --color-error-container: #fa746f;
+  --color-on-error: #fff7f6;
+  --color-on-error-container: #6e0a12;
+
+  --color-on-surface: #2c3436;
+  --color-on-surface-variant: #596063;
+  --color-on-background: #2c3436;
+  --color-outline: #757c7e;
+  --color-outline-variant: #acb3b6;
+  --color-inverse-surface: #0b0f10;
+  --color-inverse-on-surface: #9a9d9e;
+  --color-inverse-primary: #82fedf;
+
+  --font-family-headline: "Inter", sans-serif;
+  --font-family-body: "Inter", sans-serif;
+  --font-family-label: "Inter", sans-serif;
+  --font-family-login: "DM Sans", sans-serif;
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+  vertical-align: middle;
+}
