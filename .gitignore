@@ -56,6 +56,9 @@ coverage/
 .env.development.local
 .env.test.local
 .env.production.local
+environment.prod.ts
+environment.development.ts
+environment.ts
 
 # Certificados locais ou chaves
 *.jks
